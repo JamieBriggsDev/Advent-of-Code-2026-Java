@@ -41,3 +41,5 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+### Puzzle Inputs (Advent of Code asks that they are not shared) ###
+input/
