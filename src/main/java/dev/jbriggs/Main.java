@@ -7,7 +7,9 @@ import java.util.Objects;
 
 public class Main {
   static void main() throws IOException {
-    IO.println("Day 2, Part 1: " + Day02.partOne(readInput("/input/day02.txt")));
+    String input = readInput("/input/day02.txt");
+    IO.println("Day 2, Part 1: " + Day02.partOne(input));
+    IO.println("Day 2, Part 2: " + Day02.partTwo(input));
   }
 
   private static String readInput(String resource) throws IOException {
